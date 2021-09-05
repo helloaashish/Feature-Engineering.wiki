@@ -18,8 +18,10 @@ This step involves in performing the data analysis. We looked at the class distr
 <img width="898" alt="Screen Shot 2021-09-05 at 6 31 18 PM" src="https://user-images.githubusercontent.com/43627772/132144369-5beba37f-a069-49aa-9d43-f9fe6e2f74b3.png">
 <img width="841" alt="Screen Shot 2021-09-05 at 6 31 28 PM" src="https://user-images.githubusercontent.com/43627772/132144377-88e9402b-97e2-43fa-a2c2-40a7c998d221.png"> 
 
-4. [Feature Engineering](https://github.com/helloaashish/Feature-Engineering/tree/master/ICE1/03.%20Feature%20Engineering)
-5. [Model Training](https://github.com/helloaashish/Feature-Engineering/tree/master/ICE1/04.%20Model%20Training)
+4. [Feature Engineering](https://github.com/helloaashish/Feature-Engineering/tree/master/ICE1/03.%20Feature%20Engineering)<br>
+This task was performed in three different steps: Text Cleaning, Label Encoding, and Text Representation. First, we cleaned our text data by removing special characters, stop words, punctuation, possessive nouns, stemming and case transformation techniques. Then we encoded the category labels into '0' and '1' (as our classification problem was binary classification). And finally, text representation was done using TF-IDF vectors. Also, we performed train-test split with 85% for training and 15% for testing.
+5. [Model Training](https://github.com/helloaashish/Feature-Engineering/tree/master/ICE1/04.%20Model%20Training)<br>
+Finally, we trained two different Machine Learning models (SVM and KNN) using our dataset. Although our Dataset was not big enough to create robust models. However, we were able to generate results using the created dataset. The results for both ML models are shown below.
 
 
 
