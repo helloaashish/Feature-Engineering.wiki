@@ -23,6 +23,9 @@ This task was performed in three different steps: Text Cleaning, Label Encoding,
 5. [Model Training](https://github.com/helloaashish/Feature-Engineering/tree/master/ICE1/04.%20Model%20Training)<br>
 Finally, we trained two different Machine Learning models (SVM and KNN) using our dataset. Although our Dataset was not big enough to create robust models. However, we were able to generate results using the created dataset. The results for both ML models are shown below.
 
+<img width="878" alt="Screen Shot 2021-09-05 at 6 51 18 PM" src="https://user-images.githubusercontent.com/43627772/132144793-2dad84cd-bf1a-45a1-abf3-94a2dfd577a7.png"> SVM Confusion Matrix
+<img width="831" alt="Screen Shot 2021-09-05 at 6 51 58 PM" src="https://user-images.githubusercontent.com/43627772/132144799-d4cb16da-e710-42f9-8b98-7b4a983be38d.png"> KNN Confusion Matrix
+
 
 
 
