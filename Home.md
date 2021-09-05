@@ -1,4 +1,6 @@
 # ICE 1 
+## By: Aashish Pandey, aashishpandey@my.unt.edu
+##     Anjan Shrestha. anjanshrestha@my.unt.edu 
 
 
 The project consists of the following steps:
