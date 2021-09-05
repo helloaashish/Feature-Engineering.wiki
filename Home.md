@@ -12,6 +12,12 @@ The project consists of the following steps:
 <img width="1051" alt="Screen Shot 2021-09-05 at 6 09 34 PM" src="https://user-images.githubusercontent.com/43627772/132144031-75e88b94-75f9-4d03-8b5f-1b47e7829284.png"> <br>
 3. [Exploratory Data Analysis](https://github.com/helloaashish/Feature-Engineering/tree/master/ICE1/02.%20Exploratory%20Data%20Analysis) <br>
 This step involves in performing the data analysis. We looked at the class distribution and news length distribution of our dataset and the distribution looked balanced. The results are shown in the charts below.
+<img width="916" alt="Screen Shot 2021-09-05 at 6 30 27 PM" src="https://user-images.githubusercontent.com/43627772/132144356-f3a914c6-41af-46a2-9b9d-c06cabfc7e8f.png">
+<img width="937" alt="Screen Shot 2021-09-05 at 6 30 56 PM" src="https://user-images.githubusercontent.com/43627772/132144357-302c39aa-ad71-4b2e-8611-aff36931d33d.png">
+<img width="895" alt="Screen Shot 2021-09-05 at 6 31 05 PM" src="https://user-images.githubusercontent.com/43627772/132144359-aad405ef-6757-4dbe-875f-ca5cf639f642.png">
+<img width="898" alt="Screen Shot 2021-09-05 at 6 31 18 PM" src="https://user-images.githubusercontent.com/43627772/132144369-5beba37f-a069-49aa-9d43-f9fe6e2f74b3.png">
+<img width="841" alt="Screen Shot 2021-09-05 at 6 31 28 PM" src="https://user-images.githubusercontent.com/43627772/132144377-88e9402b-97e2-43fa-a2c2-40a7c998d221.png"> 
+
 4. [Feature Engineering](https://github.com/helloaashish/Feature-Engineering/tree/master/ICE1/03.%20Feature%20Engineering)
 5. [Model Training](https://github.com/helloaashish/Feature-Engineering/tree/master/ICE1/04.%20Model%20Training)
 
